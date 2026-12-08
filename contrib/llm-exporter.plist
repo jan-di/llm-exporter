@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>llm-exporter</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/llm-exporter</string>
+		<string>-ollama</string>
+		<string>-mlx-audio</string>
+		<string>-listen</string>
+		<string>:9877</string>
+	</array>
+	<!-- run as the user that runs Ollama / mlx-audio, so their processes are readable -->
+	<key>UserName</key>
+	<string>YOUR_USER</string>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/var/log/llm-exporter.log</string>
+</dict>
+</plist>

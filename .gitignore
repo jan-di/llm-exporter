@@ -1,0 +1,5 @@
+/llm-exporter
+/ollama-exporter
+*.test
+*.out
+.DS_Store
